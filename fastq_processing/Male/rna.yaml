@@ -1,0 +1,8 @@
+rna:
+  workflow: "analysis"
+  input: "/home/FCAM/edenker/SCRNA/omnition/LepRMWB/fastq/"
+  output: "/home/FCAM/edenker/SCRNA/omnition/LepRMWB/out/"
+  reference:
+    directory: "/home/FCAM/edenker/SCRNA/omnition/references/mouse/"
+    fasta: "/home/FCAM/edenker/SCRNA/omnition/references/mouse/Mus_musculus.GRCm39.dna.primary_assembly.fa.gz"
+    gtf: "/home/FCAM/edenker/SCRNA/omnition/references/mouse/Mus_musculus.GRCm39.106.gtf.gz"
