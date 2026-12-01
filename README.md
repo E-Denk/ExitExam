@@ -19,7 +19,7 @@ exitexam/
 │   │   └── 01_male_analysis.R
 ├── velocity/
 │   ├── Male/
-│   │   ├── 01_velocity_botch_samples.sh
+│   │   ├── 01_velocity_both_samples.sh
 │   │   ├── 02_male_intron_ranalysis.R
 │   │   └── 03_male_velocity.ipynb
 └── README.md
