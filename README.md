@@ -9,22 +9,39 @@ Each directory is divided by the experiment. The Female subdirectories were done
 Project Structure:
 
 -README.md
+
 -fastq_processing
+
 --Female
+
 ---01_female_mkfastq.sh
+
 ---02_female_example_countout.sh
+
 --Male
+
 ---01_male_omnition.sh
+
 ---rna.yaml
+
 -r_analysis
+
 --Female
+
 ---01_female_analysis.R
+
 --Male
+
 ---01_male_analysis.R
+
 -velocity
+
 --Male
+
 ---01_velocity_botch_samples.sh
+
 ---02_male_intron_ranalysis.R
+
 ---03_male_velocity.ipynb
 
 The velocity directory only contains Male data because that is what was used in the paper. 
